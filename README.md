@@ -9,7 +9,7 @@ AI-powered tools for Twitch streamers, exposed via the Model Context Protocol (M
 ## Quick Start (No Cloning Required)
 
 ### Prerequisites
-- Node.js 14+ and Java 11+ available on your system PATH
+- Node.js 14+ and Java 21 (or newer) available on your system PATH. The current Java source targets Java 21.
 - A Twitch account with appropriate API credentials
 
 ### Setup Configuration
@@ -133,7 +133,7 @@ See [README-developers.md](README-developers.md) for building from source.
 
 **Connection Problems:**
 - Check that both Node.js and Java are in your system PATH
-- Try running `java -version` and `node -version` to verify installation
+- Run `java -version` to confirm Java 21 or newer, and `node -version` to confirm Node.js 14 or newer
 - For Windows users: Make sure you're not running from WSL if your AI CLI is on Windows
 
 **NPX Prompts in Headless Environments:**
