@@ -47,6 +47,12 @@ Example `config.json`:
 - Best for complex moderation decisions and nuanced chat analysis
 - **Note:** Limited credits - save for heavy lifting tasks
 
+### Optional: Executor for multi-agent workflows
+
+If you use multiple AI clients or MCP servers, consider [Executor](https://executor.sh/), an open-source gateway for sharing tools across agents. It is available locally or self-hosted as well as hosted.
+
+Twitch MCP currently uses a local stdio connection; importing it into Executor requires an HTTP-compatible bridge or remote deployment. This integration has not been tested here. For now, use the direct configurations below and keep Twitch moderation permissions restricted.
+
 ### Configuration Examples
 
 #### Gemini CLI Configuration
