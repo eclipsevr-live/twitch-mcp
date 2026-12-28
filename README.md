@@ -6,6 +6,16 @@
 
 AI-powered tools for Twitch streamers, exposed via the Model Context Protocol (MCP). Connect your coding/chat assistants (Gemini CLI, Qwen Coder, Claude Code, etc.) to your Twitch chat for moderation, stream management, and engagement.
 
+## Help shape Twitch MCP
+
+Using Twitch MCP, evaluating it, or having trouble getting it to work? Short feedback is welcome, even if you're not sure it's a bug. It helps us prioritize real workflows.
+
+- **[Report a problem](https://github.com/eclipsevr-live/twitch-mcp/issues/new?title=Problem%3A%20&body=What%20were%20you%20trying%20to%20do%3F%0A%0AWhat%20happened%20instead%3F%20%28Error%20text%20if%20available%29%0A%0ASetup%20%28optional%29%3A%20MCP%20client%2C%20OS%2C%20package%20version%20%28if%20known%29%0A%0APlease%20redact%20tokens%2C%20credentials%20and%20private%20chat.)** — tell us what you tried and what happened.
+- **[Share a use case or request an improvement](https://github.com/eclipsevr-live/twitch-mcp/issues/new?title=Feedback%3A%20&body=What%20are%20you%20using%20Twitch%20MCP%20for%3F%0A%0AWhat%20would%20make%20it%20more%20useful%3F%20%28Optional%29%0A%0ASetup%20%28optional%29%3A%20MCP%20client%2C%20OS%2C%20package%20version%20%28if%20known%29)** — even one sentence is useful.
+- [Browse existing issues](https://github.com/eclipsevr-live/twitch-mcp/issues) or use the [Smithery / TypeScript version](https://github.com/eclipsevr-live/twitch-mcp-smithery) if that's the version you're using.
+
+GitHub issues are public. Please never post access tokens, credentials, full configuration files, or private chat logs. Redact sensitive details from screenshots and errors.
+
 ## Quick Start (No Cloning Required)
 
 ### Prerequisites
